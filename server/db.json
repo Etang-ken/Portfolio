@@ -1,0 +1,407 @@
+{
+  "profile": {
+    "name": "Etang Kencliff",
+    "role": "AI-Integrated Full Stack Engineer",
+    "location": "Buea, Cameroon",
+    "timezone": "Africa/Douala",
+    "available": true,
+    "email": "etangkencliffandocktabiatem@gmail.com",
+    "phone": "+237 670260611",
+    "whatsapp": "237670260611",
+    "tagline": "I build and ship web, mobile and AI-powered products end to end with Node.js, TypeScript, React and PostgreSQL.",
+    "summary": [
+      "Full Stack Engineer with 6+ years of experience building and scaling web and mobile products end to end with Node.js, TypeScript, React and PostgreSQL.",
+      "I ship AI features into production: real-time speech transcription and translation, conversational AI chat APIs, vision-based document and form import, and automated content moderation, built on OpenAI and ElevenLabs.",
+      "I connect those AI workflows to business platforms such as Shopify and Sage Intacct, backed by solid database design, API security and event-driven architecture. Proven in distributed remote teams, delivering reliable systems for 10,000+ concurrent users and high-volume financial transactions."
+    ],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "cvUrl": "/Etang_Kencliff_CV.pdf",
+    "photo": {
+      "src480": "/images/profile-480.webp",
+      "src960": "/images/profile-960.webp",
+      "alt": "Portrait of Etang Kencliff"
+    }
+  },
+  "stats": [
+    {
+      "id": "years",
+      "value": "6+",
+      "label": "Years building products"
+    },
+    {
+      "id": "users",
+      "value": "10,000+",
+      "label": "Concurrent users supported live"
+    },
+    {
+      "id": "records",
+      "value": "750,000+",
+      "label": "Legacy records migrated"
+    },
+    {
+      "id": "latency",
+      "value": "~40%",
+      "label": "Faster REST API responses"
+    }
+  ],
+  "socials": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "url": "https://github.com/Etang-ken"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/etang-kencliff-andock-tabi-atem-085226240/"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "url": "mailto:etangkencliffandocktabiatem@gmail.com"
+    },
+    {
+      "id": "whatsapp",
+      "label": "WhatsApp",
+      "url": "https://wa.me/237670260611"
+    }
+  ],
+  "services": [
+    {
+      "id": 1,
+      "title": "AI integrations",
+      "description": "Add speech, chat, vision and moderation features to your product with OpenAI and ElevenLabs, with guardrails so outputs stay reliable."
+    },
+    {
+      "id": 2,
+      "title": "Backend and APIs",
+      "description": "Secure, documented REST APIs with Node.js, TypeScript, Laravel and PostgreSQL: auth, queues, rate limiting and event-driven design."
+    },
+    {
+      "id": 3,
+      "title": "Full stack web apps",
+      "description": "From Figma to production with React, Vue.js and Tailwind CSS, wired to a backend that scales."
+    },
+    {
+      "id": 4,
+      "title": "Business platform integrations",
+      "description": "Sync data and automate workflows between your product and Shopify, Sage Intacct, Planning Center Online and more."
+    },
+    {
+      "id": 5,
+      "title": "Mobile apps",
+      "description": "Cross-platform iOS and Android apps with Flutter, sharing the same APIs as your web product."
+    }
+  ],
+  "experience": [
+    {
+      "id": 1,
+      "role": "Backend Engineer, AI Integrations",
+      "company": "Impact Factors",
+      "type": "Remote Contract",
+      "start": "Jan 2025",
+      "end": "Nov 2026",
+      "highlights": [
+        "Built a real-time livestream translation module in Node.js and TypeScript on WebSocket audio streaming, supporting 10,000+ concurrent users during live digital events.",
+        "Developed production transcription and voice-transcript APIs on OpenAI and ElevenLabs, with audio and text normalization and low-latency streaming output.",
+        "Built an AI chat API with streaming responses, prompt architecture and validation guardrails to keep outputs reliable and on-topic.",
+        "Created an image-based form importer that uses vision models to turn uploaded images into validated, structured form data, removing manual data entry.",
+        "Implemented AI content moderation to screen user-generated text before it reached live and public surfaces.",
+        "Led integrations between AI models and third-party platforms (Shopify, Sage Intacct, Planning Center Online) to automate data sync, donation and organizational workflows in real time.",
+        "Optimized PostgreSQL queries, indexes and caching, cutting REST API response times by about 40% under peak load.",
+        "Engineered a Node.js and Prisma pipeline that cleaned and migrated 750,000+ legacy records into PostgreSQL, and set up rate limiting, queues, centralized logging and fault-tolerant patterns across microservices."
+      ],
+      "tags": [
+        "Node.js",
+        "TypeScript",
+        "OpenAI",
+        "ElevenLabs",
+        "PostgreSQL",
+        "Prisma",
+        "WebSocket"
+      ]
+    },
+    {
+      "id": 2,
+      "role": "Full Stack Engineer",
+      "company": "AfroVision Group",
+      "type": "Remote Contract",
+      "start": "Jan 2022",
+      "end": "Present",
+      "highlights": [
+        "Designed and maintained secure REST APIs with Node.js, TypeScript and Laravel for multi-tenant web and mobile applications, including JWT authentication, request validation and rate limiting.",
+        "Modeled complex relational schemas in PostgreSQL with strict foreign-key constraints and managed migrations for fast, consistent data retrieval.",
+        "Built custom third-party integrations and data-synchronization workflows with product and operations teams.",
+        "Turned Figma designs into responsive interfaces using React, Vue.js and Tailwind CSS.",
+        "Reviewed pull requests, enforced code and testing standards, and fixed production issues, collaborating asynchronously across time zones."
+      ],
+      "tags": [
+        "Node.js",
+        "TypeScript",
+        "Laravel",
+        "PostgreSQL",
+        "React",
+        "Vue.js",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "id": 3,
+      "role": "Full Stack Developer",
+      "company": "Blessing Consultancy",
+      "type": "Remote Contract",
+      "start": "Feb 2022",
+      "end": "Dec 2024",
+      "highlights": [
+        "Designed and maintained secure REST APIs with Node.js, TypeScript and Laravel for multi-tenant web and mobile applications, including JWT authentication, request validation and rate limiting.",
+        "Modeled complex relational schemas in PostgreSQL with strict foreign-key constraints and managed migrations for fast, consistent data retrieval.",
+        "Built custom third-party integrations and data-synchronization workflows with product and operations teams.",
+        "Turned Figma designs into responsive interfaces using React, Vue.js and Tailwind CSS.",
+        "Reviewed pull requests, enforced code and testing standards, and fixed production issues, collaborating asynchronously across time zones."
+      ],
+      "tags": [
+        "Node.js",
+        "TypeScript",
+        "Laravel",
+        "PostgreSQL",
+        "React",
+        "Vue.js",
+        "Tailwind CSS"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": 1,
+      "degree": "B.Tech in Software Engineering",
+      "school": "University of Buea",
+      "year": "2022"
+    }
+  ],
+  "skillGroups": [
+    {
+      "id": 1,
+      "title": "AI Engineering",
+      "skills": [
+        "OpenAI API (Realtime, streaming, vision)",
+        "ElevenLabs SDK",
+        "Speech-to-text and text-to-speech pipelines",
+        "Transcription APIs",
+        "Conversational AI chat APIs",
+        "Image-to-structured-data extraction",
+        "AI content moderation",
+        "Prompt design and validation guardrails",
+        "AI-to-API workflow automation"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Backend",
+      "skills": [
+        "Node.js",
+        "TypeScript",
+        "Express",
+        "AdonisJS",
+        "Laravel",
+        "PHP",
+        "Prisma",
+        "REST APIs",
+        "Microservices",
+        "Event-Driven Architecture",
+        "Queue-Based Background Jobs",
+        "JWT Authentication",
+        "Rate Limiting",
+        "Idempotency"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Frontend and Mobile",
+      "skills": [
+        "React",
+        "Vue.js",
+        "JavaScript (ES6+)",
+        "Tailwind CSS",
+        "HTML5/CSS3",
+        "Flutter (iOS/Android)"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Databases",
+      "skills": [
+        "PostgreSQL (schema design, indexing, query optimization, migrations)",
+        "MySQL",
+        "MongoDB",
+        "Redis"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Tools and DevOps",
+      "skills": [
+        "Docker",
+        "Git/GitHub",
+        "CI/CD",
+        "AWS",
+        "Postman",
+        "Centralized logging and monitoring",
+        "Unit and integration testing"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Livestream translation",
+      "kind": "professional",
+      "category": "AI",
+      "summary": "Real-time translation of live events over WebSocket audio streaming, supporting 10,000+ concurrent users.",
+      "tags": [
+        "Node.js",
+        "TypeScript",
+        "WebSocket",
+        "OpenAI"
+      ],
+      "link": null,
+      "note": "Private client work"
+    },
+    {
+      "id": 2,
+      "title": "AI chat API",
+      "kind": "professional",
+      "category": "AI",
+      "summary": "Streaming chat API with prompt architecture and validation guardrails to keep answers reliable and on-topic.",
+      "tags": [
+        "OpenAI",
+        "Streaming",
+        "Node.js"
+      ],
+      "link": null,
+      "note": "Private client work"
+    },
+    {
+      "id": 3,
+      "title": "Image-to-form importer",
+      "kind": "professional",
+      "category": "AI",
+      "summary": "Vision models turn uploaded images into validated, structured form data and remove manual entry.",
+      "tags": [
+        "Vision",
+        "TypeScript",
+        "Validation"
+      ],
+      "link": null,
+      "note": "Private client work"
+    },
+    {
+      "id": 4,
+      "title": "Platform integrations",
+      "kind": "professional",
+      "category": "Backend",
+      "summary": "Real-time data sync and donation workflows between AI models, Shopify, Sage Intacct and Planning Center Online.",
+      "tags": [
+        "Shopify",
+        "Sage Intacct",
+        "Queues"
+      ],
+      "link": null,
+      "note": "Private client work"
+    },
+    {
+      "id": 5,
+      "title": "750k-record migration",
+      "kind": "professional",
+      "category": "Backend",
+      "summary": "Pipeline that cleaned and migrated 750,000+ legacy records into PostgreSQL with Prisma.",
+      "tags": [
+        "PostgreSQL",
+        "Prisma",
+        "Node.js"
+      ],
+      "link": null,
+      "note": "Private client work"
+    },
+    {
+      "id": 6,
+      "title": "Farmer-Deal",
+      "kind": "open-source",
+      "category": "Full-stack",
+      "summary": "Web app that connects farmers and buyers to trade fresh produce as soon as it is harvested.",
+      "tags": [
+        "MERN",
+        "Tailwind CSS"
+      ],
+      "link": "https://github.com/Etang-ken/Farmers-Deals",
+      "note": null
+    },
+    {
+      "id": 7,
+      "title": "Tutor Finder",
+      "kind": "open-source",
+      "category": "Full-stack",
+      "summary": "Helps students locate highly experienced private tutors.",
+      "tags": [
+        "MERN",
+        "Bootstrap"
+      ],
+      "link": "https://github.com/Etang-ken/online_tutor_search",
+      "note": null
+    },
+    {
+      "id": 8,
+      "title": "Employee Info",
+      "kind": "open-source",
+      "category": "Full-stack",
+      "summary": "CRUD application for managing employee information.",
+      "tags": [
+        "MERN"
+      ],
+      "link": "https://github.com/Etang-ken/Mern-Employee-info",
+      "note": null
+    },
+    {
+      "id": 9,
+      "title": "A-Blog",
+      "kind": "open-source",
+      "category": "Backend",
+      "summary": "Laravel blog where authenticated users manage posts and comments while visitors read.",
+      "tags": [
+        "Laravel",
+        "Bootstrap"
+      ],
+      "link": "https://github.com/Etang-ken/Laravel-Blog-Project",
+      "note": null
+    },
+    {
+      "id": 10,
+      "title": "Weather Web App",
+      "kind": "open-source",
+      "category": "Full-stack",
+      "summary": "Shows the climatic condition of any city in the world.",
+      "tags": [
+        "JavaScript",
+        "Laravel",
+        "CSS"
+      ],
+      "link": "https://github.com/Etang-ken/Weather-App",
+      "note": null
+    },
+    {
+      "id": 11,
+      "title": "To-Do List",
+      "kind": "open-source",
+      "category": "Full-stack",
+      "summary": "A simple JavaScript to-do list with Bootstrap styling.",
+      "tags": [
+        "JavaScript",
+        "Bootstrap"
+      ],
+      "link": "https://github.com/Etang-ken/Todo-List",
+      "note": null
+    }
+  ]
+}
