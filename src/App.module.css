@@ -1,0 +1,10 @@
+.layout { --mx: 50%; --my: 0px; max-width: 78rem; margin: 0 auto; padding: 0 var(--space-3); position: relative; }
+.main { padding-bottom: var(--space-4); }
+@media (min-width: 1024px) {
+  .layout { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-5); padding: 0 var(--space-4); }
+  .layout::before {
+    content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+    background: radial-gradient(520px circle at var(--mx) var(--my), color-mix(in srgb, var(--accent) 9%, transparent), transparent 70%);
+  }
+  .main { padding-top: 6rem; position: relative; z-index: 1; }
+}

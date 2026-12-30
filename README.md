@@ -1,62 +1,28 @@
-# Personal-Portfolio
-> This is personal portfolio website.
+# Etang Kencliff - Portfolio
 
+React 19 + TypeScript + Vite + Redux Toolkit (RTK Query). Content lives in `server/db.json` and is served by json-server in development.
 
-## Built With
+## Run
 
-- React
-- CSS
-- VS code
+```bash
+npm install
+cp .env.example .env   # fill in the EmailJS values for the contact form
+npm run dev            # Vite on :5173, json-server on :4000 (proxied at /api/v1)
+```
 
-## Live Demo
+## Scripts
 
-- [Live Demo](https://kennydev.netlify.app/)
+- `npm run lint` / `npm run typecheck` / `npm test`
+- `npm run build` - type-checks, exports `server/db.json` to static `public/api/v1/*.json`, then builds to `dist/`. No server is needed in production.
 
+## Updating content
 
-# Getting Started
-## Prerequisites:
+Edit `server/db.json` (profile, stats, services, experience, education, skillGroups, projects). Responses are validated with zod (`src/services/schemas.ts`).
 
+## CV
 
-- Create an account on github
+The downloadable CV is `public/Etang_Kencliff_CV.pdf`, copied from `ME_P/CV/main_cv`. Replace that file to update it.
 
-- Install gitbash or use git on the command line.
+## Structure
 
-- Use an IDE of your preference such as VScode.
-
-## Steps to follow:
-
-- Choose a folder in your local machine where you want this repository to be copied
-
-- Clone this [repository](https://github.com/Etang-ken/Portfolio) to your local machine 
-- ```
-  git clone git@github.com:Etang-ken/Portfolio.git
-  ```
-
-- Navigate to `cd Portfolio-master`  directory.
-
-- To install all the app dependencies on the command line run
-- ```
-  npm install
-  ``` 
-- To run app in the development mode run 
-- ```
-  npm start
-  ```
-
-
-## Author
-
-:male: **Etang Kencliff Andock**
-
-- [GitHub](https://github.com/Etang-Ken)
-- [LinkedIn](https://www.linkedin.com/in/etang-kencliff-andock-tabi-atem-085226240/)
-
-## 🤝 Contributing
-- Contributions, issues, and feature requests are welcome!
-- Feel free to check the [issues page](https://github.com/Etang-ken/Portfolio/issues).
-
-# Show your support
-Give a ⭐ if you like this project!
-
-# Acknowledgments
-Thanks to [EGATOR](https://www.youtube.com/watch?v=G-Cr00UYokU&list=WL&index=55&t=1845s) tutorial!
+`src/features/*` (feature modules), `src/components/ui` (shared UI), `src/services` (API client + schemas), `src/app` (store, hooks).

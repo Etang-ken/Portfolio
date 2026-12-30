@@ -1,0 +1,11 @@
+.list { display: grid; gap: var(--space-2); }
+.job { display: grid; gap: 0.4rem; padding: var(--space-3); border-radius: var(--radius); transition: background 0.3s; }
+.job:hover { background: var(--surface); }
+.date { font: 500 0.72rem var(--font-mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0.3rem 0 0; }
+.job h3, .job h4 { font-size: 1.05rem; }
+.type { color: var(--muted); font-size: 0.85rem; margin: 0.2rem 0 0.8rem; }
+.bullets { display: grid; gap: 0.55rem; font-size: 0.92rem; }
+.bullets li { position: relative; padding-left: 1.2rem; }
+.bullets li::before { content: '▹'; position: absolute; left: 0; color: var(--accent); }
+.eduTitle { margin: var(--space-4) 0 var(--space-1); }
+@media (min-width: 640px) { .job { grid-template-columns: 9rem 1fr; gap: var(--space-3); } }
